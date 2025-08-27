@@ -1,0 +1,577 @@
+INFO 2025-08-25 16:34:00,763 autoreload 1836 11768 Watching for file changes with StatReloader
+WARNING 2025-08-25 16:35:52,096 log 1836 18964 Bad Request: /api/signup/
+WARNING 2025-08-25 16:36:39,255 log 1836 15860 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 16:36:39,266 log 1836 15860 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 16:36:39,283 log 1836 15860 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 16:36:39,290 log 1836 17960 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 16:36:39,300 log 1836 5112 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 16:36:39,307 log 1836 16252 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 16:36:39,312 log 1836 16080 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 16:36:39,317 log 1836 15860 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 16:36:39,322 log 1836 13944 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 16:36:39,327 log 1836 17960 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 16:36:39,337 log 1836 5112 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 16:36:39,348 log 1836 16252 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 16:36:39,360 log 1836 16080 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 16:39:38,046 log 1836 16080 Not Found: /api/client/profile/
+INFO 2025-08-25 16:47:49,310 autoreload 1836 11768 C:\Users\SWH\Desktop\drivob\backend\drivo\views.py changed, reloading.
+INFO 2025-08-25 16:47:50,202 autoreload 11708 14836 Watching for file changes with StatReloader
+INFO 2025-08-25 16:48:02,562 autoreload 11708 14836 C:\Users\SWH\Desktop\drivob\backend\drivo\views.py changed, reloading.
+INFO 2025-08-25 16:48:03,381 autoreload 10956 9472 Watching for file changes with StatReloader
+INFO 2025-08-25 16:48:11,892 autoreload 10956 9472 C:\Users\SWH\Desktop\drivob\backend\drivo\views.py changed, reloading.
+INFO 2025-08-25 16:48:12,677 autoreload 17212 18800 Watching for file changes with StatReloader
+INFO 2025-08-25 16:48:19,019 autoreload 17212 18800 C:\Users\SWH\Desktop\drivob\backend\drivo\views.py changed, reloading.
+INFO 2025-08-25 16:48:20,015 autoreload 7724 15348 Watching for file changes with StatReloader
+WARNING 2025-08-25 16:48:26,797 log 7724 17036 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 16:48:26,814 log 7724 17036 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 16:48:26,826 log 7724 18328 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 16:48:26,845 log 7724 18328 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 16:48:26,850 log 7724 17036 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 16:48:26,854 log 7724 17756 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 16:48:26,862 log 7724 10736 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 16:48:26,874 log 7724 3928 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 16:48:26,884 log 7724 11040 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 16:48:26,902 log 7724 18328 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 16:48:26,922 log 7724 17036 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 16:48:26,936 log 7724 17756 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 16:48:26,943 log 7724 10736 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 16:48:28,755 log 7724 17756 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 16:48:28,772 log 7724 17756 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 16:48:28,783 log 7724 10736 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 16:48:28,805 log 7724 3928 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 16:48:28,808 log 7724 10736 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 16:48:28,812 log 7724 18328 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 16:48:28,821 log 7724 17036 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 16:48:28,825 log 7724 11040 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 16:48:28,834 log 7724 17756 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 16:48:28,858 log 7724 18328 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 16:48:28,865 log 7724 10736 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 16:48:28,872 log 7724 3928 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 16:48:28,887 log 7724 17036 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 16:48:30,101 log 7724 3928 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 16:48:30,115 log 7724 3928 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 16:48:30,126 log 7724 3928 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 16:48:30,144 log 7724 3928 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 16:48:30,150 log 7724 18328 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 16:48:30,155 log 7724 17756 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 16:48:30,158 log 7724 11040 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 16:48:30,162 log 7724 17036 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 16:48:30,169 log 7724 10736 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 16:48:30,188 log 7724 18328 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 16:48:30,194 log 7724 3928 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 16:48:30,206 log 7724 17756 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 16:48:30,221 log 7724 11040 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 16:48:31,364 log 7724 17756 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 16:48:31,380 log 7724 17756 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 16:48:31,392 log 7724 11040 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 16:48:31,403 log 7724 10736 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 16:48:31,408 log 7724 17036 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 16:48:31,411 log 7724 3928 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 16:48:31,417 log 7724 18328 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 16:48:31,423 log 7724 17756 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 16:48:31,434 log 7724 11040 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 16:48:31,443 log 7724 10736 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 16:48:31,467 log 7724 17036 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 16:48:31,480 log 7724 3928 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 16:48:31,490 log 7724 18328 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 17:09:03,155 log 7724 11768 Not Found: /api/api/save-location/
+WARNING 2025-08-25 17:09:20,677 log 7724 11768 Not Found: /api/api/save-location/
+WARNING 2025-08-25 17:09:27,940 log 7724 11768 Not Found: /api/api/save-location/
+WARNING 2025-08-25 17:09:41,099 log 7724 11768 Not Found: /api/api/save-location/
+WARNING 2025-08-25 17:09:57,859 log 7724 11768 Not Found: /api/api/save-location/
+WARNING 2025-08-25 17:12:44,756 log 7724 11768 Not Found: /api/api/save-location/
+WARNING 2025-08-25 17:14:47,534 log 7724 10032 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 17:14:47,539 log 7724 9984 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 17:14:47,543 log 7724 8520 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 17:14:47,549 log 7724 10532 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 17:14:47,552 log 7724 9716 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 17:14:47,557 log 7724 16424 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 17:14:47,570 log 7724 10032 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 17:14:47,576 log 7724 9984 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 17:14:47,588 log 7724 8520 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 17:14:47,600 log 7724 10532 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 17:14:47,608 log 7724 9716 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 17:14:47,626 log 7724 16424 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 17:14:47,633 log 7724 10032 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 17:14:49,339 log 7724 16424 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 17:14:49,357 log 7724 10032 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 17:14:49,367 log 7724 16424 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 17:14:49,382 log 7724 10532 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 17:14:49,387 log 7724 10032 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 17:14:49,389 log 7724 9716 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 17:14:49,392 log 7724 16424 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 17:14:49,395 log 7724 8520 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 17:14:49,399 log 7724 9984 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 17:14:49,413 log 7724 10032 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 17:14:49,419 log 7724 10532 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 17:14:49,426 log 7724 9716 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 17:14:49,441 log 7724 16424 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 17:14:50,294 log 7724 10532 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 17:14:50,310 log 7724 16424 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 17:14:50,316 log 7724 10532 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 17:14:50,330 log 7724 9716 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 17:14:50,333 log 7724 8520 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 17:14:50,338 log 7724 9984 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 17:14:50,345 log 7724 10032 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 17:14:50,350 log 7724 16424 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 17:14:50,354 log 7724 10532 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 17:14:50,370 log 7724 8520 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 17:14:50,378 log 7724 9716 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 17:14:50,390 log 7724 9984 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 17:14:50,401 log 7724 10032 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 17:14:51,214 log 7724 9984 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 17:14:51,229 log 7724 9984 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 17:14:51,236 log 7724 10032 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 17:14:51,249 log 7724 16424 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 17:14:51,255 log 7724 9716 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 17:14:51,263 log 7724 8520 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 17:14:51,267 log 7724 10532 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 17:14:51,271 log 7724 9984 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 17:14:51,280 log 7724 10032 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 17:14:51,295 log 7724 16424 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 17:14:51,302 log 7724 10532 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 17:14:51,310 log 7724 8520 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 17:14:51,319 log 7724 9716 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 17:14:52,177 log 7724 8520 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 17:14:52,194 log 7724 9716 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 17:14:52,200 log 7724 8520 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 17:14:52,212 log 7724 10032 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 17:14:52,216 log 7724 9984 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 17:14:52,219 log 7724 16424 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 17:14:52,223 log 7724 10532 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 17:14:52,235 log 7724 8520 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 17:14:52,244 log 7724 9716 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 17:14:52,250 log 7724 10032 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 17:14:52,258 log 7724 9984 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 17:14:52,267 log 7724 16424 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 17:14:52,277 log 7724 10532 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-25 17:14:53,025 log 7724 16424 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-25 17:14:53,040 log 7724 16424 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-25 17:14:53,049 log 7724 10532 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-25 17:14:53,061 log 7724 9984 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-25 17:14:53,068 log 7724 9716 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-25 17:14:53,072 log 7724 10032 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-25 17:14:53,077 log 7724 8520 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-25 17:14:53,082 log 7724 16424 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-25 17:14:53,087 log 7724 10532 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-25 17:14:53,104 log 7724 10032 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-25 17:14:53,111 log 7724 9716 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-25 17:14:53,118 log 7724 9984 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-25 17:14:53,129 log 7724 8520 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+INFO 2025-08-25 22:53:55,868 autoreload 5276 2276 Watching for file changes with StatReloader
+WARNING 2025-08-25 23:00:20,273 log 5276 2184 Not Found: /favicon.ico
+WARNING 2025-08-25 23:20:36,075 log 5276 7384 Unauthorized: /api/signup/
+ERROR 2025-08-25 23:20:36,320 log 5276 7384 Internal Server Error: /api/token/refresh/
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Python313\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\serializers.py", line 141, in validate
+    refresh.outstand()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 222, in outstand
+    return OutstandingToken.objects.get_or_create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'OutstandingToken' has no attribute 'objects'
+WARNING 2025-08-25 23:22:36,224 log 5276 16868 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-25 23:23:31,010 log 5276 7384 Bad Request: /api/driver-profile/
+WARNING 2025-08-25 23:23:58,507 log 5276 16868 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-25 23:40:23,699 log 5276 17488 Not Found: /api/api/save-location/
+WARNING 2025-08-25 23:47:39,857 log 5276 14208 Unauthorized: /api/login/
+WARNING 2025-08-25 23:54:35,824 log 5276 15680 Unauthorized: /api/login/
+ERROR 2025-08-25 23:54:36,376 log 5276 15680 Internal Server Error: /api/token/refresh/
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Python313\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\serializers.py", line 141, in validate
+    refresh.outstand()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 222, in outstand
+    return OutstandingToken.objects.get_or_create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'OutstandingToken' has no attribute 'objects'
+WARNING 2025-08-25 23:54:43,643 log 5276 15680 Unauthorized: /api/login/
+WARNING 2025-08-25 23:54:51,866 log 5276 15680 Unauthorized: /api/login/
+WARNING 2025-08-25 23:54:57,484 log 5276 15680 Unauthorized: /api/login/
+WARNING 2025-08-26 00:11:48,893 log 5276 19008 Not Found: /api/api/save-location/
+INFO 2025-08-26 20:44:45,785 autoreload 2260 84 Watching for file changes with StatReloader
+WARNING 2025-08-26 20:53:36,041 log 2260 15272 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-26 20:53:47,723 log 2260 15272 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-26 22:42:08,212 log 2260 16808 Not Found: /favicon.ico
+WARNING 2025-08-26 22:42:28,121 log 2260 16808 Not Found: /api/client/profile/
+WARNING 2025-08-26 23:24:27,374 log 2260 17616 Not Found: /api/rides//
+INFO 2025-08-27 00:16:47,757 autoreload 6332 3212 Watching for file changes with StatReloader
+WARNING 2025-08-27 00:19:48,700 log 6332 6700 Not Found: /api/api/save-location/
+WARNING 2025-08-27 00:20:04,332 log 6332 2720 Not Found: /favicon.ico
+WARNING 2025-08-27 00:22:07,344 log 6332 16156 Not Found: /api/api/save-location/
+WARNING 2025-08-27 00:24:35,183 log 6332 3104 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 00:24:35,197 log 6332 14588 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 00:24:35,210 log 6332 1944 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 00:24:35,215 log 6332 7632 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 00:24:35,228 log 6332 3104 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 00:24:35,231 log 6332 900 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 00:24:35,244 log 6332 7480 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 00:24:35,252 log 6332 14588 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 00:24:35,265 log 6332 1944 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 00:24:35,275 log 6332 7632 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 00:24:35,288 log 6332 3104 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 00:24:35,298 log 6332 900 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 00:24:35,311 log 6332 7480 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+INFO 2025-08-27 00:40:14,325 autoreload 6332 3212 C:\Users\SWH\Desktop\backup\backend\drivo\models.py changed, reloading.
+INFO 2025-08-27 00:40:15,432 autoreload 5576 16572 Watching for file changes with StatReloader
+INFO 2025-08-27 00:40:26,165 autoreload 5576 16572 C:\Users\SWH\Desktop\backup\backend\drivo\models.py changed, reloading.
+INFO 2025-08-27 00:40:26,919 autoreload 14080 6416 Watching for file changes with StatReloader
+INFO 2025-08-27 00:42:54,434 autoreload 14080 6416 C:\Users\SWH\Desktop\backup\backend\drivo\models.py changed, reloading.
+INFO 2025-08-27 00:42:55,331 autoreload 7336 9228 Watching for file changes with StatReloader
+INFO 2025-08-27 00:45:23,793 autoreload 7336 9228 C:\Users\SWH\Desktop\backup\backend\drivo\models.py changed, reloading.
+INFO 2025-08-27 00:45:24,759 autoreload 7620 14848 Watching for file changes with StatReloader
+WARNING 2025-08-27 00:45:37,413 log 7620 14264 Not Found: /favicon.ico
+WARNING 2025-08-27 01:21:55,955 log 7620 896 Unauthorized: /api/send-otp/
+ERROR 2025-08-27 01:21:56,180 log 7620 896 Internal Server Error: /api/token/refresh/
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Python313\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\serializers.py", line 141, in validate
+    refresh.outstand()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 222, in outstand
+    return OutstandingToken.objects.get_or_create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'OutstandingToken' has no attribute 'objects'
+WARNING 2025-08-27 01:22:01,951 log 7620 896 Bad Request: /api/signup/
+INFO 2025-08-27 01:23:36,581 autoreload 7620 14848 C:\Users\SWH\Desktop\backup\backend\drivo\urls.py changed, reloading.
+INFO 2025-08-27 01:23:37,467 autoreload 3184 2720 Watching for file changes with StatReloader
+WARNING 2025-08-27 01:23:44,439 log 3184 17492 Bad Request: /api/signup/
+WARNING 2025-08-27 01:24:14,948 log 3184 17492 Bad Request: /api/verify-otp/
+WARNING 2025-08-27 01:24:17,760 log 3184 17492 Bad Request: /api/verify-otp/
+INFO 2025-08-27 01:25:26,877 autoreload 3184 2720 C:\Users\SWH\Desktop\backup\backend\drivo\urls.py changed, reloading.
+INFO 2025-08-27 01:25:27,587 autoreload 8072 12260 Watching for file changes with StatReloader
+WARNING 2025-08-27 01:25:30,147 log 8072 19432 Bad Request: /api/verify-otp/
+INFO 2025-08-27 01:25:41,891 autoreload 8072 12260 C:\Users\SWH\Desktop\backup\backend\drivo\urls.py changed, reloading.
+INFO 2025-08-27 01:25:42,668 autoreload 16972 9576 Watching for file changes with StatReloader
+INFO 2025-08-27 01:28:28,133 autoreload 16972 9576 C:\Users\SWH\Desktop\backup\backend\drivo\models.py changed, reloading.
+INFO 2025-08-27 01:28:28,880 autoreload 2896 13852 Watching for file changes with StatReloader
+INFO 2025-08-27 01:29:44,692 autoreload 2896 13852 C:\Users\SWH\Desktop\backup\backend\drivo\views.py changed, reloading.
+INFO 2025-08-27 01:29:45,461 autoreload 7216 8744 Watching for file changes with StatReloader
+INFO 2025-08-27 01:30:36,044 autoreload 7216 8744 C:\Users\SWH\Desktop\backup\backend\drivo\views.py changed, reloading.
+INFO 2025-08-27 01:30:36,735 autoreload 14884 16208 Watching for file changes with StatReloader
+INFO 2025-08-27 01:30:58,582 autoreload 14884 16208 C:\Users\SWH\Desktop\backup\backend\drivo\urls.py changed, reloading.
+INFO 2025-08-27 01:30:59,329 autoreload 2604 11796 Watching for file changes with StatReloader
+WARNING 2025-08-27 01:31:01,571 log 2604 7264 Bad Request: /api/verify-otp/
+WARNING 2025-08-27 01:31:36,243 log 2604 3868 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-27 01:32:15,298 log 2604 10180 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:32:15,320 log 2604 10180 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 01:32:15,328 log 2604 9560 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 01:32:15,336 log 2604 10756 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 01:32:15,346 log 2604 6860 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 01:32:15,351 log 2604 11764 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 01:32:15,360 log 2604 7348 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 01:32:15,366 log 2604 10180 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 01:32:15,379 log 2604 9560 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 01:32:15,392 log 2604 10756 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 01:32:15,398 log 2604 6860 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 01:32:15,409 log 2604 11764 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 01:32:15,416 log 2604 7348 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:32:15,425 log 2604 10180 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 01:33:48,750 log 2604 3868 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:33:55,273 log 2604 3868 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:40:06,932 log 2604 2652 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:40:15,301 log 2604 2652 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:42:53,559 log 2604 2612 Bad Request: /api/signup/
+WARNING 2025-08-27 01:48:10,490 log 2604 13728 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:49:43,280 log 2604 13728 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-27 01:50:45,371 log 2604 10980 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:50:45,402 log 2604 10980 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 01:50:45,417 log 2604 15728 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 01:50:45,422 log 2604 19632 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 01:50:45,435 log 2604 9156 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 01:50:45,443 log 2604 20104 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 01:50:45,452 log 2604 8696 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 01:50:45,457 log 2604 10980 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 01:50:45,468 log 2604 15728 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 01:50:45,473 log 2604 19632 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 01:50:45,490 log 2604 9156 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 01:50:45,503 log 2604 20104 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 01:50:45,516 log 2604 8696 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 01:50:45,522 log 2604 10980 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:56:19,738 log 2604 9212 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 01:56:19,747 log 2604 10564 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 01:56:19,759 log 2604 8880 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 01:56:19,769 log 2604 9212 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 01:56:19,781 log 2604 19488 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 01:56:19,787 log 2604 700 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 01:56:19,797 log 2604 10564 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 01:56:19,801 log 2604 11596 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 01:56:19,812 log 2604 8880 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 01:56:19,827 log 2604 9212 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 01:56:19,842 log 2604 19488 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 01:56:19,856 log 2604 700 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 01:56:19,865 log 2604 10564 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:02:20,361 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:05:09,896 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:05:10,459 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:06:27,679 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:06:39,139 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:06:47,889 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:07:42,830 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:07:50,132 log 2604 19976 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:27,260 log 2604 10500 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:27,278 log 2604 10500 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:08:27,296 log 2604 10500 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:08:27,307 log 2604 4376 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:08:27,311 log 2604 3312 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:08:27,318 log 2604 19708 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:08:27,326 log 2604 13072 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:08:27,330 log 2604 7356 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:08:27,334 log 2604 10500 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:08:27,347 log 2604 4376 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:08:27,359 log 2604 3312 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:27,370 log 2604 19708 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:08:27,381 log 2604 13072 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:08:27,394 log 2604 7356 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:08:45,359 log 2604 13072 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:45,386 log 2604 7356 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:08:45,391 log 2604 13072 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:08:45,408 log 2604 19708 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:08:45,411 log 2604 4376 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:08:45,415 log 2604 3312 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:08:45,419 log 2604 10500 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:08:45,459 log 2604 4376 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:08:45,433 log 2604 13072 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:08:45,446 log 2604 19708 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:08:45,428 log 2604 7356 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:08:45,551 log 2604 3312 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:45,567 log 2604 10500 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:08:45,573 log 2604 4376 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:08:48,869 log 2604 10500 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:48,888 log 2604 4376 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:08:48,895 log 2604 10500 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:08:48,907 log 2604 19708 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:08:48,913 log 2604 3312 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:08:48,917 log 2604 7356 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:08:48,922 log 2604 13072 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:08:48,928 log 2604 4376 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:08:48,940 log 2604 10500 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:08:48,953 log 2604 19708 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:48,969 log 2604 3312 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:08:48,982 log 2604 7356 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:08:48,995 log 2604 13072 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:08:49,006 log 2604 10500 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:08:50,594 log 2604 13072 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:50,607 log 2604 13072 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:08:50,619 log 2604 10500 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:08:50,634 log 2604 19708 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:08:50,641 log 2604 7356 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:08:50,645 log 2604 13072 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:08:50,648 log 2604 4376 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:08:50,653 log 2604 3312 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:08:50,661 log 2604 10500 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:08:50,668 log 2604 19708 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:50,680 log 2604 7356 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:08:50,690 log 2604 13072 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:08:50,706 log 2604 4376 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:08:50,712 log 2604 3312 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:08:53,692 log 2604 4376 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:53,706 log 2604 3312 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:08:53,716 log 2604 4376 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:08:53,728 log 2604 4376 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:08:53,737 log 2604 13072 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:08:53,743 log 2604 3312 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:08:53,746 log 2604 19708 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:08:53,754 log 2604 7356 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:08:53,762 log 2604 10500 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:08:53,775 log 2604 4376 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:08:53,785 log 2604 13072 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:08:53,798 log 2604 3312 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:08:53,808 log 2604 19708 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:08:53,814 log 2604 7356 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:09:01,370 log 2604 19708 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:09:01,390 log 2604 19708 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:09:01,395 log 2604 7356 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:09:01,406 log 2604 3312 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:09:01,409 log 2604 10500 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:09:01,413 log 2604 13072 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:09:01,417 log 2604 4376 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:09:01,427 log 2604 19708 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:09:01,433 log 2604 7356 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:09:01,443 log 2604 3312 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:09:01,459 log 2604 10500 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:09:01,465 log 2604 13072 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:09:01,482 log 2604 4376 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:09:01,491 log 2604 19708 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:13:26,569 log 2604 20200 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:14:33,017 log 2604 7628 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:14:33,039 log 2604 18912 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:14:33,045 log 2604 7628 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:14:33,063 log 2604 20292 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:14:33,068 log 2604 2544 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:14:33,072 log 2604 18912 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:14:33,075 log 2604 7628 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:14:33,083 log 2604 12860 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:14:33,087 log 2604 13436 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:14:33,099 log 2604 20292 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:14:33,111 log 2604 18912 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:14:33,117 log 2604 2544 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:14:33,128 log 2604 7628 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:14:33,139 log 2604 12860 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:14:40,792 log 2604 20200 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:15:05,847 log 2604 12860 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:15:05,848 log 2604 7628 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 02:15:05,862 log 2604 2544 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 02:15:05,873 log 2604 20292 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 02:15:05,877 log 2604 18912 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 02:15:05,882 log 2604 12860 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 02:15:05,885 log 2604 13436 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 02:15:05,891 log 2604 7628 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 02:15:05,900 log 2604 2544 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 02:15:05,911 log 2604 20292 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 02:15:05,926 log 2604 18912 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 02:15:05,939 log 2604 12860 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 02:15:05,948 log 2604 13436 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 02:30:36,776 log 2604 14600 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:41:19,938 log 2604 1004 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:43:10,072 log 2604 1004 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:43:10,347 log 2604 1004 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:43:33,501 log 2604 1004 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:43:39,155 log 2604 1004 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:44:16,313 log 2604 1004 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:44:32,091 log 2604 1004 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 02:59:44,085 log 2604 12964 Not Found: /api/api/save-location/
+WARNING 2025-08-27 02:59:47,841 log 2604 12964 Not Found: /api/api/save-location/
+WARNING 2025-08-27 03:01:55,608 log 2604 12964 Not Found: /api/api/save-location/
+WARNING 2025-08-27 03:02:57,191 log 2604 12964 Not Found: /api/api/save-location/
+WARNING 2025-08-27 03:04:48,403 log 2604 12964 Not Found: /api/api/save-location/
+WARNING 2025-08-27 03:07:07,763 log 2604 12964 Not Found: /api/api/save-location/
+INFO 2025-08-27 10:12:44,891 autoreload 3220 16360 Watching for file changes with StatReloader
+WARNING 2025-08-27 10:13:48,320 log 3220 11872 Unauthorized: /api/login/
+ERROR 2025-08-27 10:13:48,490 log 3220 11872 Internal Server Error: /api/token/refresh/
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Python313\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Python313\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\site-packages\rest_framework\serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\serializers.py", line 141, in validate
+    refresh.outstand()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 222, in outstand
+    return OutstandingToken.objects.get_or_create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'OutstandingToken' has no attribute 'objects'
+WARNING 2025-08-27 10:15:05,852 log 3220 7432 Not Found: /favicon.ico
+WARNING 2025-08-27 10:21:03,535 log 3220 11872 Not Found: /api/api/save-location/
+WARNING 2025-08-27 10:22:05,437 log 3220 18808 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 10:22:05,464 log 3220 19316 Not Found: /media/profile_pics/6a765e7e-4510-4b23-b7c6-704a9ee56c1b.png
+WARNING 2025-08-27 10:22:05,469 log 3220 18808 Not Found: /media/profile_pics/32976891-06d5-4540-9cc1-a41785f7df76_TA5KZEX.png
+WARNING 2025-08-27 10:22:05,475 log 3220 14720 Not Found: /media/profile_pics/278f657d-2fbc-41e5-a2b0-fe08e0edb95d.jpeg
+WARNING 2025-08-27 10:22:05,485 log 3220 16468 Not Found: /media/profile_pics/a4a4bbb0-f0b8-4034-bb43-47cb8fcb4461.png
+WARNING 2025-08-27 10:22:05,493 log 3220 10020 Not Found: /media/profile_pics/202743fe-2e84-4850-9705-42c6d38f104c.png
+WARNING 2025-08-27 10:22:05,505 log 3220 14968 Not Found: /media/profile_pics/8141c8df-0fe9-4760-94bb-bdf42e72623b_q2UiiyX.png
+WARNING 2025-08-27 10:22:05,511 log 3220 19316 Not Found: /media/profile_pics/cb649e00-35e5-4c11-9824-deba6e2f5ca3.png
+WARNING 2025-08-27 10:22:05,531 log 3220 18808 Not Found: /media/profile_pics/2bd9eb3f-015b-4df5-9a31-43d6516d64d9.jpeg
+WARNING 2025-08-27 10:22:05,544 log 3220 16468 Not Found: /media/profile_pics/3cbd9750-1d9f-4d6c-8a8f-e94987157f72.png
+WARNING 2025-08-27 10:22:05,555 log 3220 14720 Not Found: /media/profile_pics/default_client.png
+WARNING 2025-08-27 10:22:05,573 log 3220 10020 Not Found: /media/profile_pics/8058687c-fff5-4e21-8450-5437e683febb.png
+WARNING 2025-08-27 10:22:05,577 log 3220 14968 Not Found: /media/profile_pics/dcce4f7f-2174-42b5-91d7-9bd3043aacac.png
+WARNING 2025-08-27 10:22:05,589 log 3220 19316 Not Found: /media/profile_pics/c38aec47-0b3f-4a60-a832-16704be9eb12_1PIj1Rh.png
+WARNING 2025-08-27 10:24:06,266 log 3220 11872 Not Found: /api/api/save-location/
+WARNING 2025-08-27 10:40:58,530 log 3220 7844 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-27 10:41:19,935 log 3220 7844 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-27 10:52:56,562 log 3220 12928 Not Found: /media/profile_pics/default_driver.png
+INFO 2025-08-27 14:06:31,686 autoreload 2732 14364 Watching for file changes with StatReloader
+WARNING 2025-08-27 14:09:39,097 log 2732 4480 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-27 14:10:51,657 log 2732 9120 Bad Request: /api/payments/
+WARNING 2025-08-27 14:15:05,982 log 2732 4156 Not Found: /media/profile_pics/default_driver.png
+WARNING 2025-08-27 14:18:03,048 log 2732 4156 Not Found: /media/profile_pics/default_driver.png

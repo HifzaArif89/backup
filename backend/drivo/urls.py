@@ -1,0 +1,92 @@
+from django.urls import path, include
+from rest_framework.routers import DefaultRouter
+from drivo.views import (
+    UserViewSet,
+    DriverProfileViewSet,
+    ClientProfileViewSet,
+    SignupView,
+    RideViewSet,
+    PaymentViewSet,
+    ReviewViewSet,
+    SendOTPView,
+    VerifyOTPView,
+    SetUserTypeView,
+    ClientProfileView,
+    DriverProfileView,
+    SaveLocationView,
+    GetCurrentLocationView,
+    GeocodeView,
+    UserTypeView,
+    RequestDebugView,
+    CacheStatsView,
+    ResetPasswordView,
+    AvailableDriversView,
+    DebugDriversView,
+    UpdateDriverLocationView,
+    UpdateClientLocationView,
+    DriverRideRequestsView,
+    DriverCurrentRideView,
+    RideStatusUpdateView,
+    DriverEarningsView,
+    ClientRideHistoryView,
+    DriverRideHistoryView,
+    NotificationPreferencesView,
+    PushNotificationTokenView,
+    AdminDashboardView,
+    AdminDriverApprovalView,
+    AdminRideManagementView,
+    SystemStatisticsView,
+    CreateRideReviewView,
+    test_media_view,
+    serve_media_view,
+)
+from rest_framework_simplejwt.views import (
+    TokenObtainPairView,
+    TokenRefreshView,
+)
+
+router = DefaultRouter()
+router.register(r'users', UserViewSet)
+router.register(r'drivers', DriverProfileViewSet)
+router.register(r'clients', ClientProfileViewSet)
+router.register(r'rides', RideViewSet)
+router.register(r'payments', PaymentViewSet)
+router.register(r'reviews', ReviewViewSet)
+
+urlpatterns = [
+    path('', include(router.urls)),
+    path('signup/', SignupView.as_view(), name='signup'),
+    path('send-otp/', SendOTPView.as_view(), name='send-otp'),
+    path('verify-otp/', VerifyOTPView.as_view(), name='verify-otp'),
+    path('set-user-type/', SetUserTypeView.as_view(), name='set-user-type'),
+    path('user-type/', UserTypeView.as_view(), name='user-type'),
+    path('user-profile/', ClientProfileView.as_view(), name='client-profile'),
+    path('driver-profile/', DriverProfileView.as_view(), name='driver-profile'),
+    path('save-location/', SaveLocationView.as_view(), name='save-location'),
+    path('get-current-location/', GetCurrentLocationView.as_view(), name='get-current-location'),
+    path('geocode/', GeocodeView.as_view(), name='geocode'),
+    path('request-debug/', RequestDebugView.as_view(), name='request-debug'),
+    path('cache-stats/', CacheStatsView.as_view(), name='cache-stats'),
+    path('reset-password/', ResetPasswordView.as_view(), name='reset-password'),
+    path('available-drivers/', AvailableDriversView.as_view(), name='available-drivers'),
+    path('debug-drivers/', DebugDriversView.as_view(), name='debug-drivers'),
+    path('login/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
+    path('token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
+    path('update-driver-location/', UpdateDriverLocationView.as_view(), name='update-driver-location'),
+    path('update-client-location/', UpdateClientLocationView.as_view(), name='update-client-location'),
+    path('driver-ride-requests/', DriverRideRequestsView.as_view(), name='driver-ride-requests'),
+    path('driver-current-ride/', DriverCurrentRideView.as_view(), name='driver-current-ride'),
+    path('ride-status-update/', RideStatusUpdateView.as_view(), name='ride-status-update'),
+    path('driver-earnings/', DriverEarningsView.as_view(), name='driver-earnings'),
+    path('client-ride-history/', ClientRideHistoryView.as_view(), name='client-ride-history'),
+    path('driver-ride-history/', DriverRideHistoryView.as_view(), name='driver-ride-history'),
+    path('notification-preferences/', NotificationPreferencesView.as_view(), name='notification-preferences'),
+    path('push-notification-token/', PushNotificationTokenView.as_view(), name='push-notification-token'),
+    path('admin-dashboard/', AdminDashboardView.as_view(), name='admin-dashboard'),
+    path('admin-driver-approval/', AdminDriverApprovalView.as_view(), name='admin-driver-approval'),
+    path('admin-ride-management/', AdminRideManagementView.as_view(), name='admin-ride-management'),
+    path('system-statistics/', SystemStatisticsView.as_view(), name='system-statistics'),
+    path('test-media/', test_media_view, name='test-media'),
+    path('media/<path:path>', serve_media_view, name='serve-media'),
+    path('rides/<int:ride_id>/review/', CreateRideReviewView.as_view(), name='create-ride-review'),
+]
